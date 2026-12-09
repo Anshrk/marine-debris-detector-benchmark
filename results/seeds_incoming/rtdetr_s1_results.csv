@@ -1,0 +1,2 @@
+model,seed,train_minutes,epochs_run,ATL_sum,AVL_sum,val_P,val_R,val_mAP50,val_mAP50_95,val_infer_ms,test_P,test_R,test_mAP50,test_mAP50_95,test_infer_ms
+rtdetr-l,1,305.7,110,0.47,0.2381,0.9389,0.9149,0.9617,0.9614,46.9,0.924,0.8862,0.9343,0.9342,44.5
