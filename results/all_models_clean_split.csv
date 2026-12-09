@@ -5,4 +5,3 @@ yolov10m,0,kaggle runA results.csv,129.9,0.9086,0.8115,0.8812,0.8807,0.9363,0.80
 yolo11m,0,kaggle runA results.csv,116.5,0.9036,0.7987,0.8896,0.8884,0.9461,0.8498,0.9189,0.9177,31.1,re-run in same environment as the others
 yolo26m,0,kaggle eval notebook F log,131.3,0.945,0.901,0.9567,0.9565,0.9439,0.8726,0.9284,0.9282,29.0,train time from epoch csv; best epoch 82
 rtdetr-l,0,kaggle eval notebook F log,298.0,0.9164,0.9478,0.9666,0.9666,0.9073,0.8992,0.9408,0.9407,35.2,"batch 8 (memory); stopped early at epoch 107, best 77"
-yolo11m_FIRST_RUN,0,first Kaggle notebook (ultralytics 8.4.52),148.0,0.9238,0.7706,0.9025,0.902,0.9228,0.7374,0.8317,0.8304,,older environment; superseded by the re-run above

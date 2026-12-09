@@ -2,7 +2,7 @@
 """Merge seed 0 + the seed runs (seeds 1, 2) into mean/std tables for the paper.
 
 Put every results.csv that comes back from the seed notebooks in results/seeds_incoming/ (any file names, e.g.
-shah_1_results.csv). Seed 0 is read from results/all_models_clean_split.csv (the FIRST_RUN row is ignored).
+shah_1_results.csv). Seed 0 is read from results/all_models_clean_split.csv.
 Writes results/seeds_summary.csv (mean, std, min, max per model) and prints a LaTeX table body.
 Usage:  python3 scripts/aggregate_seeds.py
 """

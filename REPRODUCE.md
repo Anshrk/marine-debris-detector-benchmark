@@ -24,7 +24,7 @@ Expected: 961 validation and 473 test images. Library: `ultralytics==8.4.230` (`
 - Every headline number: `results/all_models_clean_split.csv`
 - Per-model summaries: `results/yolov8m_summary/`, `results/yolov10_yolo11_summary/`
 - Audit: `results/leakage_audit/`; confidence intervals, cost, robustness, strict subset: `results/ci_cost_robustness/`
-- Per-epoch curves: `models/yolov8m`, `models/rtdetr-l`, `models/yolo26m`, `models/yolo11m_first_run`
+- Per-epoch curves: `models/yolov8m`, `models/rtdetr-l`, `models/yolo26m`
 - Raw Kaggle logs: `results/kaggle_logs/` (local only, git ignores them)
 
 ## Known gaps (small files that only exist on Kaggle until downloaded)
