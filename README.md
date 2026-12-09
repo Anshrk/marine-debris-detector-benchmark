@@ -12,6 +12,7 @@ results/
   yolov8m_summary/             results.csv, per_class.csv, ssim_threshold.csv from the YOLOv8m/RT-DETR run
   yolov10_yolo11_summary/      same for the YOLOv10m + YOLO11m run
   kaggle_logs/                 downloaded Kaggle logs (they only keep the last part of long runs)
+paper/access/    IEEE Access version (built by scripts/make_access.py from the conference .tex) + SUBMISSION_CHECKLIST.md
 models/           trained weights (best.pt) and per-epoch results.csv: yolov8m, rtdetr-l, yolo26m, yolo11m_first_run
                   all_best_weights/ = every best.pt in one place, LOCAL ONLY (git-ignored, not on GitHub; checksums in its README)
 ```
