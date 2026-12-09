@@ -34,6 +34,7 @@ def load_tokens(path):
         line = line.strip()
         if not line or line.startswith("#") or "=" not in line: continue
         name, tok = [x.strip() for x in line.split("=", 1)]
+        tok = tok.split("#")[0].strip()          # allow comments after the token
         if tok: out[name] = tok
     return out
 
