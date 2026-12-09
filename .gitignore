@@ -65,3 +65,6 @@ venv/
 # quick-test outputs that are not real results
 results/ci_cost_robustness/_SMOKE*/
 
+
+# weights of all 18 seed runs (local + private Kaggle dataset only)
+models/seed_weights/
