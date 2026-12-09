@@ -1,7 +1,6 @@
 # How to regenerate every result (if the Kaggle notebooks are lost)
 
-Everything needed is in this repository, including the trained weights (`models/all_best_weights/`, about 300 MB).
-They are also in the Kaggle dataset `marine-weights-all`. Keeping one more copy on Drive or a disk is still a good idea.
+Code, notebooks, results and the paper are in this repository. The trained weights (`models/all_best_weights/`, about 460 MB) are NOT in git (removed from the history on purpose); they are kept locally, in the Kaggle dataset `marine-weights-all`, and in a backup folder outside the repo. Keep one more copy on Drive or a disk.
 
 ## Data
 Roboflow project `mekhala-bz4an/underwater_marine-debris`, version 1 (needs your own Roboflow key).

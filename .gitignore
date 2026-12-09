@@ -12,8 +12,8 @@ access_token
 
 # ---------- big binaries: share these separately (Drive / Kaggle dataset / Git LFS) ----------
 *.pt
-# ...except the final trained weights, which are kept in the repo
-!models/all_best_weights/*.pt
+# trained weights are kept locally only (removed from git history on 2026-12-09)
+models/all_best_weights/
 *.pth
 *.onnx
 *.engine
@@ -65,5 +65,3 @@ venv/
 # quick-test outputs that are not real results
 results/ci_cost_robustness/_SMOKE*/
 
-# too big for GitHub (>100 MB); kept locally, see models/all_best_weights/README.md
-models/all_best_weights/fasterrcnn_r50fpn_best.pt
