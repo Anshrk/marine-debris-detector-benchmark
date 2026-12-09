@@ -1,12 +1,12 @@
-Seed runs for Shah
+Seed runs for Namrata
 ==================
 
 Purpose: train every model with two more random seeds (seeds 1 and 2) under the SAME settings as seed 0,
 so the paper can report mean and standard deviation. Everyone runs a different share; nothing overlaps.
 
 Your notebooks (in this folder):
-  - seeds_shah_1.ipynb: RT-DETR-l seed 2, then YOLOv8m seed 1 (about 6.8 h)
-  - seeds_shah_2.ipynb: YOLOv10m seed 1, YOLOv10m seed 2, YOLO26m seed 1 (about 6.5 h)
+  - seeds_namrata_1.ipynb: RT-DETR-l seed 2, then YOLOv8m seed 1 (about 6.8 h)
+  - seeds_namrata_2.ipynb: YOLOv10m seed 1, YOLOv10m seed 2, YOLO26m seed 1 (about 6.5 h)
 
 GPU quota needed on YOUR Kaggle account: about 13.3 h. Check 'Your Kaggle Quota' first.
 Calendar time if you start both notebooks at the same time: about 7 to 8 h (the two notebooks run at the same time), plus any queue wait.

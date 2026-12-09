@@ -6,9 +6,9 @@ Needs: the Kaggle dataset `Trash-ICRA19-YOLO-Format` (hasanmahmudshanto) as the 
 | Person | Notebooks | GPU hours (est.) | Calendar time (2 at once) |
 |---|---|---|---|
 | ansh | rtdetr-l, yolov8m | 7.2 | about 5.7 h |
-| shah | yolov9m, yolo11m | 4.8 | about 3.2 h |
+| namrata | yolov9m, yolo11m | 4.8 | about 3.2 h |
 | third | yolov10m, yolo26m | 4.6 | about 2.8 h |
 
 Times are estimates scaled from the main-dataset runs (75 epochs on about 5,400 training frames).
-Do these AFTER the seed runs for people who already carry a big seed share (shah), or on the same day if quota allows.
+Do these AFTER the seed runs for people who already carry a big seed share (namrata), or on the same day if quota allows.
 Superseded: the earlier three-model package in `notebooks/for_friend/kaggle_I_icra19.ipynb`.

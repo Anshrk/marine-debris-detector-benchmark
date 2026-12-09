@@ -1,4 +1,4 @@
-ICRA19 runs for Shah
+ICRA19 runs for Namrata
 ==================
 
 Purpose: repeat the model comparison on a SECOND dataset (Trash-ICRA19) that is split by VIDEO, to see whether the

@@ -8,7 +8,7 @@ Usage
   python3 scripts/check_runs.py                      # everything run in the last 24 hours
   python3 scripts/check_runs.py --hours 12 --match seed
   python3 scripts/check_runs.py --since "2026-12-09 09:00" --match seed   # ignore older notebooks
-  python3 scripts/check_runs.py --expect ansh=1,shah=2,my3=2     # warn if a person has fewer notebooks than expected
+  python3 scripts/check_runs.py --expect ansh=1,namrata=2,my3=2     # warn if a person has fewer notebooks than expected
   python3 scripts/check_runs.py --watch 600          # repeat every 10 minutes, print only when something changes
 Exit code: 0 = all fine or still running, 1 = something failed or was cancelled, 2 = nothing found / tokens missing.
 """
@@ -20,7 +20,7 @@ ap.add_argument("--tokens", default=f"{ROOT}/api_tokens")
 ap.add_argument("--hours", type=float, default=24, help="only notebooks run in the last N hours")
 ap.add_argument("--since", default="", help="only notebooks run after this UTC time, e.g. \"2026-12-09 09:00\"")
 ap.add_argument("--match", default="", help="only notebooks whose name contains this text (e.g. seed)")
-ap.add_argument("--expect", default="", help="expected notebook counts, e.g. ansh=1,shah=2,my3=2")
+ap.add_argument("--expect", default="", help="expected notebook counts, e.g. ansh=1,namrata=2,my3=2")
 ap.add_argument("--watch", type=int, default=0, help="repeat every N seconds")
 args = ap.parse_args()
 
