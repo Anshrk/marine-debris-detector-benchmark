@@ -68,3 +68,6 @@ results/ci_cost_robustness/_SMOKE*/
 
 # weights of all 18 seed runs (local + private Kaggle dataset only)
 models/seed_weights/
+
+.venv-kaggle/
+results/kaggle_fetch/
