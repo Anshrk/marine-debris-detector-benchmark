@@ -22,6 +22,8 @@ BATCH_OVERRIDE = {"rtdetr-l.pt": 8}   # heavier models that may run out of GPU m
 TIME_BUDGET_H = 8.5          # unverified session cap (docs unclear, maybe 9 h): do not start a run that would not fit
 DEFAULT_RUN_H = 3.0          # assumed length of a run before one has been timed
 RUN_SSIM_EVAL = True
+JOBS = None                  # optional exact list of (model, seed) pairs, e.g. [("yolov9m.pt", 1), ("yolov8m.pt", 2)]; overrides MODELS x SEEDS
+EST_H = {"yolov8m.pt": 1.9, "yolov9m.pt": 2.6, "yolov10m.pt": 2.2, "yolo11m.pt": 2.0, "yolo26m.pt": 2.2, "rtdetr-l.pt": 5.0}   # expected hours on T4 x2
 # ----------------------------------------------------------------------------
 
 import os, re, sys, json, time, shutil, subprocess, traceback
@@ -95,7 +97,8 @@ rows, per_class = [], []
 durations = []
 for seed in SEEDS:
     for model_name in MODELS:
-        need = max(durations) if durations else DEFAULT_RUN_H
+        if JOBS and (model_name, seed) not in {tuple(j) for j in JOBS}: continue
+        need = EST_H.get(model_name, DEFAULT_RUN_H)
         if elapsed_h() + need > TIME_BUDGET_H:
             print(f"SKIP {model_name} seed {seed}: {elapsed_h():.1f} h used, run needs ~{need:.1f} h")
             continue
