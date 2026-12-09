@@ -23,7 +23,8 @@ models/           trained weights (best.pt) and per-epoch results.csv: yolov8m, 
 | kaggle_B_yolov8_rtdetr.ipynb | YOLOv8m + RT-DETR-l | used (RT-DETR eval crashed, since fixed) |
 | kaggle_E_yolo26_rtdetr.ipynb | YOLO26m + RT-DETR-l | not needed any more (weights recovered) |
 | kaggle_F_eval_weights.ipynb | evaluate saved .pt files on the clean val/test splits | used (RT-DETR, YOLO26) |
-| kaggle_G_audit_cpu.ipynb | CPU-only near-duplicate leakage audit (SSIM) | written, NOT run yet |
+| kaggle_G_audit_cpu.ipynb | CPU-only near-duplicate leakage audit (SSIM) | **used** (results in results/leakage_audit/); now saves all per-image scores |
+| kaggle_H_ci_cost_robustness.ipynb | bootstrap confidence intervals, cost (params/FLOPs/latency), robustness to degradations, and scores on the strict no-near-duplicate test subset | written, NOT run yet (needs all six .pt files in one Kaggle dataset) |
 | kaggle_C_fasterrcnn.ipynb | torchvision Faster R-CNN, run with SMOKE_TEST first | written, untested |
 | kaggle_D_florence2.ipynb | Florence-2 fine-tune, run with SMOKE_TEST first | written, untested |
 

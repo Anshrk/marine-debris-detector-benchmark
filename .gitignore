@@ -57,3 +57,6 @@ venv/
 ._*
 .idea/
 .vscode/
+
+# quick-test outputs that are not real results
+results/ci_cost_robustness/_SMOKE*/
