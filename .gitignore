@@ -1,4 +1,6 @@
 # ---------- secrets: NEVER commit (Roboflow / Kaggle keys, tokens) ----------
+api_tokens
+api_tokens*
 .env
 *.env
 kaggle.json
