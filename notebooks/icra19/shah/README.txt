@@ -14,9 +14,9 @@ SETUP FOR EACH NOTEBOOK (own Kaggle account only)
 1. kaggle.com/code -> New Notebook -> File -> Import Notebook -> choose the notebook.
 2. Add Input -> Datasets -> search "Trash-ICRA19-YOLO-Format" (owner: hasanmahmudshanto) -> add it. NOTHING ELSE as input.
 3. Settings: Accelerator = GPU T4 x2, Internet = ON. No Roboflow key is needed for this one.
-4. FIRST RUN (quick test, about 10 minutes): leave "SMOKE = True" at the top. Save Version -> Save & Run All.
+4. OPTIONAL QUICK TEST (about 10 minutes): the notebook now starts with SMOKE = False (full run). To test first, change it to "SMOKE = True" at the top, then Save Version -> Save & Run All.
    Check the Logs for lines starting with "RESULT ICRA19". If you see FAILED or a Traceback, send the last 30 lines to Ansh.
-5. FULL RUN: change "SMOKE = True" to "SMOKE = False" and run again (Save Version -> Save & Run All). Do not cancel it once it is running.
+5. FULL RUN: make sure it says "SMOKE = False" (the default) and run (Save Version -> Save & Run All). Do not cancel it once it is running.
 6. Do not change anything else (epochs, split seed, batch size, image size).
 
 WHEN IT FINISHES
