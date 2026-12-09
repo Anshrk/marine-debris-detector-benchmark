@@ -25,6 +25,7 @@ models/           trained weights (best.pt) and per-epoch results.csv: yolov8m, 
 | kaggle_F_eval_weights.ipynb | evaluate saved .pt files on the clean val/test splits | used (RT-DETR, YOLO26) |
 | kaggle_G_audit_cpu.ipynb | CPU-only near-duplicate leakage audit (SSIM) | **used** (results in results/leakage_audit/); now saves all per-image scores |
 | kaggle_H_ci_cost_robustness.ipynb | bootstrap confidence intervals, cost (params/FLOPs/latency), robustness to degradations, and scores on the strict no-near-duplicate test subset | written, NOT run yet (needs all six .pt files in one Kaggle dataset) |
+| kaggle_I_icra19.ipynb | second dataset: Trash-ICRA19 re-split BY VIDEO (the shipped split leaks), trains the chosen models | written, untested (run SMOKE first; needs the Kaggle dataset `hasanmahmudshanto/trash-icra19-yolo-format` as an input) |
 | kaggle_C_fasterrcnn.ipynb | torchvision Faster R-CNN, run with SMOKE_TEST first | written, untested |
 | kaggle_D_florence2.ipynb | Florence-2 fine-tune, run with SMOKE_TEST first | written, untested |
 
