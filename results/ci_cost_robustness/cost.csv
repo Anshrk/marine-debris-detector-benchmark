@@ -1,0 +1,7 @@
+model,params_M,GFLOPs,latency_ms_batch1
+rtdetr,32.01,105.4,61.5
+yolo11m,20.04,67.8,30.8
+yolo26m,20.36,68.1,31.3
+yolov10m,15.32,59.0,30.6
+yolov8m,25.85,78.7,40.7
+yolov9m,20.02,76.6,39.0
