@@ -1,0 +1,5 @@
+split,n,median_max_ssim,frac_ge_0.80,frac_ge_0.90,frac_ge_0.95
+valid (original),1025,0.343,0.249,0.231,0.138
+valid (clean),961,0.365,0.265,0.247,0.147
+test (original),513,0.376,0.24,0.228,0.127
+test (clean),473,0.398,0.26,0.247,0.137

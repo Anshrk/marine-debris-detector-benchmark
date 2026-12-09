@@ -1,0 +1,6 @@
+ultralytics==8.4.230
+roboflow
+pandas
+scikit-image
+opencv-python
+pyyaml

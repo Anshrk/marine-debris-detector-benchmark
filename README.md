@@ -1,0 +1,33 @@
+# Marine debris detection paper: project map
+
+```
+paper/            LaTeX project (conference_101719.tex, figures, IEEEtran, built PDF)
+reference/        original material: teacher's two .docx reports, the first YOLO11 Kaggle notebook, original download zip
+notebooks/
+  kaggle/         notebooks and scripts to paste/import into Kaggle (see table below)
+  for_friend/     the notebook + README for your friend's own Kaggle account
+lab/              the same experiments as a command-line script for the college A100 (not used yet)
+results/
+  all_models_clean_split.csv   THE comparison table: every model, clean validation + test numbers
+  yolov8m_summary/             results.csv, per_class.csv, ssim_threshold.csv from the YOLOv8m/RT-DETR run
+  yolov10_yolo11_summary/      same for the YOLOv10m + YOLO11m run
+  kaggle_logs/                 downloaded Kaggle logs (they only keep the last part of long runs)
+models/           trained weights (best.pt) and per-epoch results.csv: yolov8m, rtdetr-l, yolo26m, yolo11m_first_run
+                  all_best_weights/ = every best.pt in one place (see its README; yolov9m, yolov10m, yolo11m still to download)
+```
+
+## Notebooks (notebooks/kaggle/)
+| File | Purpose | Status |
+|---|---|---|
+| kaggle_overnight.ipynb / .py | train + evaluate several YOLO-family models, SSIM filter test | used (A run: yolov10m, yolo11m) |
+| kaggle_B_yolov8_rtdetr.ipynb | YOLOv8m + RT-DETR-l | used (RT-DETR eval crashed, since fixed) |
+| kaggle_E_yolo26_rtdetr.ipynb | YOLO26m + RT-DETR-l | not needed any more (weights recovered) |
+| kaggle_F_eval_weights.ipynb | evaluate saved .pt files on the clean val/test splits | used (RT-DETR, YOLO26) |
+| kaggle_G_audit_cpu.ipynb | CPU-only near-duplicate leakage audit (SSIM) | written, NOT run yet |
+| kaggle_C_fasterrcnn.ipynb | torchvision Faster R-CNN, run with SMOKE_TEST first | written, untested |
+| kaggle_D_florence2.ipynb | Florence-2 fine-tune, run with SMOKE_TEST first | written, untested |
+
+## Where things stand (2026-12-09)
+- Six models trained and tested on the same clean split, one seed each. Clean test mAP50: RT-DETR-l 94.1, YOLOv9m 93.0, YOLO26m 92.8, YOLOv8m 92.6, YOLO11m 91.9, YOLOv10m 91.7 (no clear winner).
+- The paper text WAS rewritten on 2026-12-09 with the fair six-model results (no clear winner); red [Pending: ...] markers show what is still to add.
+- Audit done: ~14% of cleaned test images still have an SSIM>=0.95 near-duplicate in train. To do: ICRA19 second dataset with a video-level split, Faster R-CNN + Florence-2, seeds 1-2, paper rewrite, reference check, author biographies.

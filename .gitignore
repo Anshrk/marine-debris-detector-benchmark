@@ -1,0 +1,59 @@
+# ---------- secrets: NEVER commit (Roboflow / Kaggle keys, tokens) ----------
+.env
+*.env
+kaggle.json
+credentials.json
+access_token
+*.token
+*api_key*
+*apikey*
+
+# ---------- big binaries: share these separately (Drive / Kaggle dataset / Git LFS) ----------
+*.pt
+*.pth
+*.onnx
+*.engine
+*.zip
+*.docx
+# unzipped copies of weights (thousands of tiny files)
+models/**/best/
+models/**/last/
+
+# ---------- data and run outputs that can be recreated ----------
+Underwater_Marine-Debris-1/
+work/
+work_*/
+runs/
+clean/
+clean_coco/
+degraded/
+*.cache
+results/kaggle_logs/
+reference/
+*.log
+
+# ---------- LaTeX build files (keep .tex, .cls, figures and the final PDF) ----------
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.out
+*.toc
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+paper/plagiarism_check/*.pdf
+
+# ---------- python / editor / OS junk ----------
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+*-env/
+.DS_Store
+._*
+.idea/
+.vscode/

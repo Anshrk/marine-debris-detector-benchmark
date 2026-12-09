@@ -1,0 +1,8 @@
+model,seed,source,train_minutes,val_P,val_R,val_mAP50,val_mAP50_95,test_P,test_R,test_mAP50,test_mAP50_95,infer_ms_test,note
+yolov8m,0,kaggle runB results.csv,112.3,0.9248,0.8852,0.9252,0.9241,0.8982,0.8952,0.9255,0.9255,25.1,
+yolov9m,0,kaggle yolov9 log,152.1,0.9109,0.8897,0.9486,0.9479,0.9612,0.861,0.9304,0.9296,,val/test from Ultralytics validation of best.pt
+yolov10m,0,kaggle runA results.csv,129.9,0.9086,0.8115,0.8812,0.8807,0.9363,0.8093,0.9168,0.916,25.8,
+yolo11m,0,kaggle runA results.csv,116.5,0.9036,0.7987,0.8896,0.8884,0.9461,0.8498,0.9189,0.9177,31.1,re-run in same environment as the others
+yolo26m,0,kaggle eval notebook F log,131.3,0.945,0.901,0.9567,0.9565,0.9439,0.8726,0.9284,0.9282,29.0,train time from epoch csv; best epoch 82
+rtdetr-l,0,kaggle eval notebook F log,298.0,0.9164,0.9478,0.9666,0.9666,0.9073,0.8992,0.9408,0.9407,35.2,"batch 8 (memory); stopped early at epoch 107, best 77"
+yolo11m_FIRST_RUN,0,first Kaggle notebook (ultralytics 8.4.52),148.0,0.9238,0.7706,0.9025,0.902,0.9228,0.7374,0.8317,0.8304,,older environment; superseded by the re-run above

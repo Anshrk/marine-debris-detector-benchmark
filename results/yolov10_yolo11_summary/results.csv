@@ -1,0 +1,3 @@
+model,seed,train_minutes,epochs_run,ATL_sum,AVL_sum,val_P,val_R,val_mAP50,val_mAP50_95,val_infer_ms,test_P,test_R,test_mAP50,test_mAP50_95,test_infer_ms
+yolov10m,0,129.9,110,1.9556,0.9147,0.9086,0.8115,0.8812,0.8807,24.1,0.9363,0.8093,0.9168,0.916,25.8
+yolo11m,0,116.5,110,1.8551,1.0535,0.9036,0.7987,0.8896,0.8884,30.0,0.9461,0.8498,0.9189,0.9177,31.1
