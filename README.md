@@ -26,10 +26,10 @@ models/           trained weights (best.pt) and per-epoch results.csv: yolov8m, 
 | kaggle_G_audit_cpu.ipynb | CPU-only near-duplicate leakage audit (SSIM) | **used** (results in results/leakage_audit/); now saves all per-image scores |
 | kaggle_H_ci_cost_robustness.ipynb | bootstrap confidence intervals, cost (params/FLOPs/latency), robustness to degradations, and scores on the strict no-near-duplicate test subset | written, NOT run yet (needs all six .pt files in one Kaggle dataset) |
 | kaggle_I_icra19.ipynb (generic) and `notebooks/icra19/<person>/` (one notebook per model, 2 per person) | second dataset: Trash-ICRA19 re-split BY VIDEO (the shipped split leaks), trains the chosen models | written, untested (run SMOKE first; needs the Kaggle dataset `hasanmahmudshanto/trash-icra19-yolo-format` as an input) |
-| kaggle_C_fasterrcnn.ipynb | torchvision Faster R-CNN, run with SMOKE_TEST first | written, untested |
+| kaggle_C_fasterrcnn.ipynb | torchvision Faster R-CNN, run with SMOKE_TEST first | done: test mAP50 81.5 (own eval), results in results/fasterrcnn/ |
 | kaggle_D_florence2.ipynb | Florence-2 fine-tune, run with SMOKE_TEST first | written, untested |
 
 ## Where things stand (2026-12-09)
 - Six models trained and tested on the same clean split, one seed each. Clean test mAP50: RT-DETR-l 94.1, YOLOv9m 93.0, YOLO26m 92.8, YOLOv8m 92.6, YOLO11m 91.9, YOLOv10m 91.7 (no clear winner).
 - The paper text WAS rewritten on 2026-12-09 with the fair six-model results (no clear winner); red [Pending: ...] markers show what is still to add.
-- Audit done: ~14% of cleaned test images still have an SSIM>=0.95 near-duplicate in train. To do: ICRA19 second dataset with a video-level split, Faster R-CNN + Florence-2, seeds 1-2, paper rewrite, reference check, author biographies.
+- Audit done: ~14% of cleaned test images still have an SSIM>=0.95 near-duplicate in train. Faster R-CNN done (in paper). To do: ICRA19 second dataset with a video-level split, Florence-2, seeds 1-2, paper rewrite, reference check, author biographies.

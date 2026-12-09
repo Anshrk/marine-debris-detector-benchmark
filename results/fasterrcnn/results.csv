@@ -1,0 +1,2 @@
+model,seed,train_minutes,epochs_run,best_epoch,ATL,val_P,val_R,val_mAP50,val_mAP50_95,val_infer_ms,test_P,test_R,test_mAP50,test_mAP50_95,test_infer_ms
+faster_rcnn_r50fpn_torchvision,0,228.0,50,35,0.0126,0.9463,0.8577,0.7989,0.7989,69.4,0.9679,0.8813,0.815,0.815,69.6

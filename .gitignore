@@ -64,3 +64,6 @@ venv/
 
 # quick-test outputs that are not real results
 results/ci_cost_robustness/_SMOKE*/
+
+# too big for GitHub (>100 MB); kept locally, see models/all_best_weights/README.md
+models/all_best_weights/fasterrcnn_r50fpn_best.pt
