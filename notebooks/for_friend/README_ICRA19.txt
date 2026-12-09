@@ -1,7 +1,7 @@
 Second-dataset runs (ICRA19) on YOUR OWN Kaggle account
 =======================================================
 
-File: kaggle_I_icra19.ipynb  (trains YOLOv8m, YOLOv9m and YOLO26m on Trash-ICRA19; about 6 hours of GPU in total)
+File: kaggle_I_icra19.ipynb  (trains YOLOv8m, YOLOv9m and YOLO26m on Trash-ICRA19; about 7 hours of GPU in total (75 epochs per model))
 
 Use only your own Kaggle account. No Roboflow key is needed for this one.
 
@@ -21,5 +21,5 @@ Use only your own Kaggle account. No Roboflow key is needed for this one.
 Important: do not change anything else in the notebook (epochs, split seed, batch size, image size).
 Every model must use the same settings so the comparison is fair. Only the MODELS list may differ.
 
-Quota note: check "Your Kaggle Quota" (GPU hours) before starting; the full run needs about 6 hours.
+Quota note: check "Your Kaggle Quota" (GPU hours) before starting; the full run needs about 7 hours.
 If you are short, remove "yolo26m.pt" from the MODELS list and send Ansh a note: he will run it.
