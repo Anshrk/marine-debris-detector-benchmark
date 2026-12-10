@@ -10,7 +10,7 @@ steps = [
     ("2  Clean split", "remove shared source images\nvalid 961 / test 473\nSSIM near-duplicate audit", "#dbe9f6"),
     ("3  Train", "six detectors + Faster R-CNN\nsame protocol, COCO-pretrained", "#e3f2dc"),
     ("4  Evaluate", "mAP50, bootstrap CIs, cost,\nnoise / blur / haze robustness", "#e3f2dc"),
-    ("5  Apply", "video tracking; SSIM filter\nfor new images", "#fbe9d4"),
+    ("5  Filter", "SSIM filter rejects images\nalready in the training set", "#fbe9d4"),
 ]
 fig, ax = plt.subplots(figsize=(3.45, 3.6), dpi=300)
 ax.set_xlim(0, 10); ax.set_ylim(0, 10); ax.axis("off")
