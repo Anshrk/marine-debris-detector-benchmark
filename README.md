@@ -34,3 +34,6 @@ models/           trained weights (best.pt) and per-epoch results.csv: yolov8m, 
 - Six models trained and tested on the same clean split, one seed each. Clean test mAP50: RT-DETR-l 94.1, YOLOv9m 93.0, YOLO26m 92.8, YOLOv8m 92.6, YOLO11m 91.9, YOLOv10m 91.7 (no clear winner).
 - The paper text WAS rewritten on 2026-12-09 with the fair six-model results (no clear winner); red [Pending: ...] markers show what is still to add.
 - Audit done: ~14% of cleaned test images still have an SSIM>=0.95 near-duplicate in train. Faster R-CNN done (in paper). To do: ICRA19 second dataset with a video-level split, Florence-2, seeds 1-2, paper rewrite, reference check, author biographies.
+
+
+- results/all18/ (J: evaluation of all 18 models, summary via scripts/summarize_all18.py), results/icra19/ (second dataset)
