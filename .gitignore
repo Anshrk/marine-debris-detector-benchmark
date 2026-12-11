@@ -71,3 +71,9 @@ models/seed_weights/
 
 .venv-kaggle/
 results/kaggle_fetch/
+
+# manuscript and internal notes: kept locally, not in the public repository
+paper/
+turnitin/
+REPORT_TO_TEACHERS.md
+results/_paper_before_*.tex

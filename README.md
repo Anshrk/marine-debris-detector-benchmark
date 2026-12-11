@@ -1,7 +1,7 @@
 # Marine debris detection paper: project map
 
 ```
-paper/            LaTeX project (conference_101719.tex, figures, IEEEtran, built PDF)
+paper/            (local only, not in the repository) the manuscript
 reference/        original material: teacher's two .docx reports, the first YOLO11 Kaggle notebook, original download zip
 notebooks/
   kaggle/         notebooks and scripts to paste/import into Kaggle (see table below)
@@ -12,7 +12,6 @@ results/
   yolov8m_summary/             results.csv, per_class.csv, ssim_threshold.csv from the YOLOv8m/RT-DETR run
   yolov10_yolo11_summary/      same for the YOLOv10m + YOLO11m run
   kaggle_logs/                 downloaded Kaggle logs (they only keep the last part of long runs)
-paper/access/    IEEE Access version (built by scripts/make_access.py from the conference .tex) + SUBMISSION_CHECKLIST.md
 models/           trained weights (best.pt) and per-epoch results.csv: yolov8m, rtdetr-l, yolo26m
                   all_best_weights/ = every best.pt in one place, LOCAL ONLY (git-ignored, not on GitHub; checksums in its README)
 ```
@@ -37,3 +36,6 @@ models/           trained weights (best.pt) and per-epoch results.csv: yolov8m, 
 
 
 - results/all18/ (J: evaluation of all 18 models, summary via scripts/summarize_all18.py), results/icra19/ (second dataset)
+
+## Licence
+GNU Affero General Public License v3.0 (see LICENSE). The code calls Ultralytics, which is also AGPL-3.0. The datasets (Underwater Marine Debris on Roboflow, Trash-ICRA19) are not included and keep their own licences.
