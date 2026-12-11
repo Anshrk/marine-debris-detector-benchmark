@@ -77,3 +77,4 @@ paper/
 turnitin/
 REPORT_TO_TEACHERS.md
 results/_paper_before_*.tex
+scripts/make_access.py
